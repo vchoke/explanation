@@ -33,7 +33,7 @@ read_chs:
         ;-----------------------------------------
         ; セクタ読み込み
         ;-----------------------------------------
-        mov ch, [si + drive.head]
+        mov dh, [si + drive.head]
         mov dl, [si + 0]
         mov ax, 0x0000
         mov es, ax
