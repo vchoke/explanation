@@ -36,21 +36,21 @@ draw_char:
         ;-----------------------------------------
         movzx ebx, word[ebp + 16]
 
-        cdecl	vga_set_read_plane, 0x03
-        cdecl	vga_set_write_plane, 0x08
-        cdecl	vram_font_copy, esi, edi, 0x08, ebx
+        cdecl vga_set_read_plane, 0x03
+        cdecl vga_set_write_plane, 0x08
+        cdecl vram_font_copy, esi, edi, 0x08, ebx
 
-        cdecl	vga_set_read_plane, 0x02
-        cdecl	vga_set_write_plane, 0x04
-        cdecl	vram_font_copy, esi, edi, 0x04, ebx
+        cdecl vga_set_read_plane, 0x02
+        cdecl vga_set_write_plane, 0x04
+        cdecl vram_font_copy, esi, edi, 0x04, ebx
 
-        cdecl	vga_set_read_plane, 0x01
-        cdecl	vga_set_write_plane, 0x02
-        cdecl	vram_font_copy, esi, edi, 0x02, ebx
+        cdecl vga_set_read_plane, 0x01
+        cdecl vga_set_write_plane, 0x02
+        cdecl vram_font_copy, esi, edi, 0x02, ebx
 
-        cdecl	vga_set_read_plane, 0x00
-        cdecl	vga_set_write_plane, 0x01
-        cdecl	vram_font_copy, esi, edi, 0x01, ebx
+        cdecl vga_set_read_plane, 0x00
+        cdecl vga_set_write_plane, 0x01
+        cdecl vram_font_copy, esi, edi, 0x01, ebx
 
         ;-----------------------------------------
         ; 【レジスタの復帰】
