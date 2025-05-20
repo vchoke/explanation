@@ -69,6 +69,7 @@ itoa:
 
         mov si, dx
         mov dl, byte[.ascii + si]
+
         mov [di], dl
         dec di
 
