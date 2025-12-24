@@ -1,4 +1,4 @@
-# testOS
+# Shikata
 
 ## About this repository
 
