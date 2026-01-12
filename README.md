@@ -1,4 +1,4 @@
-# vedastr
+# TerraformMod
 
 ## About this repository
 
